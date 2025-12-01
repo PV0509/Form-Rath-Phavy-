@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        .container{
+            display: flex;
+            justify-content: center;
+            max-width: 600px;
+            background-color: grey;
+            
+            padding: 50px;
+            margin: 30px auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            border-radius: 50px;
+            color: rgb(50, 229, 229);
+        }
+        h2{
+            text-align: center;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form>
+            <h2>Create Account</h2>
+            <label for="f-n">First Name*</label>
+            <input type="text" placeholder="enter your first name" id="f-n" name="f-n">
+            
+            <label for="l-n">Last Name*</label>
+            <input type="text" placeholder="enter your last name" id="l-n" name="l-n"><br>
+            
+            <label for="email">Email*</label>
+            <input type="text" placeholder="enter your email" id="email" name="email"><br>
+            
+            <label for="password">Password*</label>
+            <input type="text" placeholder="enter your password" id="password" name="password">
+            
+            <label for="password1">Confirm Password*</label>
+            <input type="text" placeholder="enter your password again" id="password1" name="password1"><br>
+         
+            
+            <label for="age">Age *</label>
+            <input type="text" placeholder="enter your age" name="age" id="age"><br>
+            
+            
+            <label for="gender">Gender*</label><br>
+            <input type="radio" id="women" name="sex" value="Female" id="gender" name="gender">
+            <label for="women">Female</label>
+            <input type="radio" id="male" name="sex" value="Male">
+            <label for="male">Male</label>  
+
+            <label for="music">Hobies</label>
+            <input type="checkbox" id="music" name="music" value="Music">
+            <label for="music">Music</label>
+            <input type="checkbox" id="sport" name="sport" value="sport">
+            <label for="sport">Sport</label>
+            <input type="checkbox" id="Travel" name="Travel" value="Travel">
+            <label for="Travel">Travel</label>
+            <input type="checkbox" id="movie" name="movie" value="Movie"><br>
+            <label for="movie">Movie</label>
+            <label for="employ"> Source Of Income</label><br>
+            <select name="employ" id="employ">
+                <option value="employed">Employed</option>
+                <option value="it">IT</option>
+                <option value="web">WEB</option>
+                <option value="bank">Bank</option>
+                <option value="other">Other...</option>
+
+            </select><br>
+
+
+           <p><label for="income">Incomes</label><br></p> 
+            <input type="range" id="income" name="income" min="0" max="200000"><br>
+            
+
+            <label for="Bio">Bio</label>
+            <textarea id="Bio" name="Bio" rows="10" cols="50"></textarea>
+
+        </form>
+
+    </div>
+    
+</body>
+</html>
